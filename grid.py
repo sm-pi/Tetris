@@ -7,11 +7,6 @@ class Grid:
         # 0 = empty space
         self.cells = [[0 for _ in range(COLS)] for _ in range(ROWS)]
         
-        # Our temporary test block
-        self.cells[19][4] = 1 
-        self.cells[19][5] = 1
-        self.cells[18][4] = 1
-        self.cells[18][5] = 1 
 
     def draw(self, screen):
         # Fill background
